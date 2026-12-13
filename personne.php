@@ -1,6 +1,11 @@
 <?php 
  class personne{
     protected $nom;
-    protected $age=15;
+    protected $age;
+
+    public function __construct($nom,$age){
+        $this->nom = $nom;
+        $this->age = $age;
+    }
 }
 ?>
