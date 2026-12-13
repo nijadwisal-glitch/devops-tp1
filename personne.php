@@ -7,6 +7,13 @@
         $this->nom = $nom;
         $this->age = $age;
     }
-    
+    PUBLIC function getNom(){
+        return $this->nom;
+    }
+
+    PUBLIC function getAge(){
+        return $this->age;
+    }
+
 }
 ?>
